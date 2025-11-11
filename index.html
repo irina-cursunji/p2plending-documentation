@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="None">
+        
+        
+        <link rel="shortcut icon" href="img/favicon.ico">
+        <title>My Docs</title>
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+        <link href="css/fontawesome.min.css" rel="stylesheet">
+        <link href="css/brands.min.css" rel="stylesheet">
+        <link href="css/solid.min.css" rel="stylesheet">
+        <link href="css/v4-font-face.min.css" rel="stylesheet">
+        <link href="css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body class="homepage">
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href=".">My Docs</a>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#p2p-credit-risk-lending-simulation-platform" class="nav-link">P2P Credit Risk &amp; Lending Simulation Platform</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#abstract" class="nav-link">Abstract</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#1-project-overview" class="nav-link">1. Project Overview</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#2-technology-stack" class="nav-link">2. Technology Stack</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#3-system-architecture" class="nav-link">3. System Architecture</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#4-credit-risk-engine" class="nav-link">4. Credit-Risk Engine</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#5-kyc-aml-workflow" class="nav-link">5. KYC / AML Workflow</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#6-user-project-models" class="nav-link">6. User &amp; Project Models</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#7-investments-capital-allocation" class="nav-link">7. Investments &amp; Capital Allocation</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#8-quantitative-engineering-methods" class="nav-link">8. Quantitative &amp; Engineering Methods</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#9-api-backend" class="nav-link">9. API &amp; Backend</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#10-setup-execution" class="nav-link">10. Setup &amp; Execution</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#11-research-applications" class="nav-link">11. Research Applications</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#12-example-academic-summary" class="nav-link">12. Example Academic Summary</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#13-acknowledgements" class="nav-link">13. Acknowledgements</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#14-references-further-reading" class="nav-link">14. References &amp; Further Reading</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="p2p-credit-risk-lending-simulation-platform">P2P Credit Risk &amp; Lending Simulation Platform</h1>
+<p><strong>Author:</strong> Irina Cursunji<br />
+<strong>Affiliation:</strong> Independent Developer — Financial Engineering Focus  </p>
+<hr />
+<h2 id="abstract">Abstract</h2>
+<p>This project implements a <strong>peer-to-peer (P2P) credit and investment platform prototype</strong>, developed to explore how <em>quantitative credit-risk models, KYC/AML compliance systems, and investor allocation frameworks</em> can be integrated into a unified financial-technology environment.  </p>
+<p>Built with <strong>Python 3.13</strong>, <strong>Django 4.2</strong>, and <strong>PostgreSQL</strong>, the system demonstrates the architecture of a modern credit intermediation engine:<br />
+- Borrowers submit funding requests,<br />
+- Risk models assign credit scores and expected loss metrics,<br />
+- Investors allocate capital across risk-weighted opportunities.  </p>
+<p>The prototype was created as part of Irina Cursunji’s preparation for the <strong>EPFL Master in Financial Engineering</strong> program.  </p>
+<hr />
+<h2 id="1-project-overview">1. Project Overview</h2>
+<p>The platform simulates a <strong>digital credit intermediation environment</strong>, integrating:<br />
+- <strong>Credit-risk estimation</strong> via borrower and project-level variables,<br />
+- <strong>KYC/AML verification</strong> in line with EU compliance standards,<br />
+- <strong>Investor portfolio allocation</strong> across credit-rated projects,<br />
+- <strong>Administrative dashboards</strong> for liquidity and compliance monitoring.  </p>
+<p>The project combines applied programming, financial mathematics, and data-driven risk analytics — demonstrating an understanding of <em>how financial-engineering principles translate into functional systems</em>.</p>
+<hr />
+<h2 id="2-technology-stack">2. Technology Stack</h2>
+<table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Technology</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Backend</td>
+<td><strong>Python 3.13 + Django 4.2</strong></td>
+<td>Core business logic and ORM</td>
+</tr>
+<tr>
+<td>Database</td>
+<td><strong>PostgreSQL</strong></td>
+<td>Persistent storage of user, project, and KYC data</td>
+</tr>
+<tr>
+<td>API</td>
+<td><strong>Django REST Framework</strong></td>
+<td>Exposes REST endpoints</td>
+</tr>
+<tr>
+<td>Compliance</td>
+<td><strong>django-allauth + MFA</strong></td>
+<td>Secure authentication and identity management</td>
+</tr>
+<tr>
+<td>Risk Analytics</td>
+<td><strong>NumPy / pandas / matplotlib</strong></td>
+<td>Credit-risk modelling and visualisation</td>
+</tr>
+<tr>
+<td>Dev Tools</td>
+<td><strong>pytest, ruff, mypy</strong></td>
+<td>Testing, linting, type safety</td>
+</tr>
+<tr>
+<td>Documentation</td>
+<td><strong>MkDocs + Material Theme</strong></td>
+<td>Developer and academic documentation</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="3-system-architecture">3. System Architecture</h2>
+<p>The platform follows a <strong>modular Django architecture</strong>, where each sub-application represents a financial subsystem.  </p>
+<h3 id="project-structure">📁 Project Structure</h3>
+<h4 id="bridge-capital-master">bridge-capital-master/</h4>
+<h5 id="config">config/</h5>
+<h5 id="users">users/</h5>
+<p>Custom user model, authentication logic</p>
+<h5 id="projects">projects/</h5>
+<p>Borrower loan projects</p>
+<h5 id="credit_risk_analysis">credit_risk_analysis/</h5>
+<p>Quantitative credit-risk computation</p>
+<h5 id="kyc_aml">kyc_aml/</h5>
+<p>KYC / AML verification workflows</p>
+<h5 id="investments">investments/</h5>
+<p>Investor allocations &amp; positions</p>
+<h5 id="locations">locations/</h5>
+<p>Country &amp; region metadata</p>
+<h5 id="frontend_pages">frontend_pages/</h5>
+<p>Informational and UI templates</p>
+<h5 id="managepy-django-entrypoint">manage.py              Django entrypoint</h5>
+<h3 id="each-sub-app-corresponds-to-a-financial-subsystem">Each sub-app corresponds to a financial subsystem:</h3>
+<h4 id="app-function">App    Function</h4>
+<h5 id="users_1">users</h5>
+<p>Defines borrower and investor entities</p>
+<h5 id="projects_1">projects</h5>
+<p>Handles loan / funding requests</p>
+<h5 id="credit_risk_analysis_1">credit_risk_analysis</h5>
+<p>Core risk engine and PD estimation</p>
+<h4 id="kyc_aml_1">kyc_aml</h4>
+<p>Identity verification and compliance</p>
+<h4 id="investments_1">investments</h4>
+<p>Investor allocations and portfolio tracking</p>
+<h2 id="4-credit-risk-engine">4. Credit-Risk Engine</h2>
+<p>The credit_risk_analysis module represents the quantitative core of the system.
+It connects borrower and project data to compute probability of default (PD), expected loss (EL), and credit ratings.</p>
+<h3 id="41-interface-example">4.1 Interface Example</h3>
+<p>score = calculate_credit_risk(user, project)
+Inputs:
+Borrower data and KYC history
+Project parameters (amount, term, geography, purpose)
+Verification signals (status, flags)
+Outputs:
+Continuous risk score between 0–1
+Discrete risk rating (A / B / C …)
+Probability of default (PD) or expected loss (EL)</p>
+<h3 id="42-modelling-framework">4.2 Modelling Framework</h3>
+<p>The system is designed to incorporate multiple quantitative approaches:
+Model Type  Method  Description
+Logistic / Probit Models    Regression-based PD estimation  Classical credit-risk scoring
+Machine Learning Models XGBoost, LightGBM   Nonlinear pattern detection
+Scenario Stress Tests   Monte Carlo or deterministic shocks Portfolio-level loss sensitivity
+Portfolio Metrics   VaR, Expected Shortfall Aggregated portfolio risk indicators
+These components allow flexible research use — from empirical PD calibration to portfolio stress testing.</p>
+<h3 id="43-credit-risk-workflow">4.3 Credit-Risk Workflow</h3>
+<p>Project Submission: Borrower submits a new funding request.
+Data Aggregation: Risk engine aggregates borrower and project-level features.
+Computation: calculate_credit_risk() estimates PD and rating class.
+Decision: Project approval depends on credit score thresholds.
+Capital Allocation: Approved projects become investable; investors allocate across risk tiers.
+This module demonstrates Irina Cursunji’s focus on quantitative model integration within web-based systems, bridging financial theory with applied software engineering.</p>
+<h2 id="5-kyc-aml-workflow">5. KYC / AML Workflow</h2>
+<p>The kyc_aml app provides configurable identity verification and AML enforcement.</p>
+<h3 id="51-main-models">5.1 Main Models</h3>
+<h4 id="kycapplication">KycApplication</h4>
+<p>Stores:
+User identity and address proofs
+Document metadata (issue / expiry dates)
+Compliance status (PENDING, VERIFIED, REJECTED)
+Reviewer information and audit timestamps</p>
+<h4 id="kycsetting">KycSetting</h4>
+<p>Configures platform-wide compliance parameters:
+enable_kyc — global toggle
+allow_resubmission — reapplication policy
+number_kyc_tries — retry limit
+run_check_on_expiry — automatic re-verification
+review_frequency — periodic review in days</p>
+<h3 id="52-academic-relevance">5.2 Academic Relevance</h3>
+<p>Implements operational risk management controls, reflecting real-world financial regulation and demonstrating awareness of the intersection between quantitative systems and compliance.</p>
+<h2 id="6-user-project-models">6. User &amp; Project Models</h2>
+<h4 id="user-model">User Model</h4>
+<p>Extends AbstractUser with custom account_type (Borrower / Investor)
+Integrates django-allauth and MFA
+Supports enhanced authentication workflows</p>
+<h4 id="project-model">Project Model</h4>
+<p>Represents borrower’s loan request
+Fields: amount, term, use_of_proceeds, country, risk_score
+Linked to borrower (ForeignKey)
+Approval dependent on credit-risk output</p>
+<p>Together, these models form the borrower–investor linkage layer.</p>
+<h2 id="7-investments-capital-allocation">7. Investments &amp; Capital Allocation</h2>
+<p>The investments app manages capital allocation and portfolio structure.</p>
+<h3 id="71-core-models">7.1 Core Models</h3>
+<p>Investment — individual investor commitments
+Portfolio — aggregation of user-level investments
+ReturnProfile — performance analytics snapshot</p>
+<h3 id="72-planned-extensions">7.2 Planned Extensions</h3>
+<p>Monte Carlo portfolio simulation
+Credit-VaR and Expected Shortfall computation
+Correlation analysis between project defaults
+This layer operationalises risk–return tradeoffs, connecting theoretical portfolio models with real investment data.</p>
+<h2 id="8-quantitative-engineering-methods">8. Quantitative &amp; Engineering Methods</h2>
+<p>Domain  Methodology
+Credit Risk Logistic / Bayesian PD estimation
+Portfolio Risk  Variance–Covariance and Monte Carlo simulation
+System Design   Django MVC pattern; PostgreSQL normalisation
+Compliance  Rule-based KYC document validation
+Testing pytest unit tests and API validation
+Demonstrates how financial-engineering methods can be embedded within real systems.</p>
+<h2 id="9-api-backend">9. API &amp; Backend</h2>
+<p>The system uses Django REST Framework (DRF) for all external interfaces.</p>
+<h3 id="91-configuration-example">9.1 Configuration Example</h3>
+<p>REST_FRAMEWORK = {
+    "DEFAULT_AUTHENTICATION_CLASSES": (
+        "rest_framework.authentication.SessionAuthentication",
+        "rest_framework.authentication.TokenAuthentication",
+    ),
+    "DEFAULT_PERMISSION_CLASSES": (
+        "rest_framework.permissions.IsAuthenticated",
+    ),
+}</p>
+<h3 id="92-core-endpoints">9.2 Core Endpoints</h3>
+<p>Endpoint    Description
+/api/projects/  Create and list borrower projects
+/api/kyc/   Submit and review KYC forms
+/api/investments/   Record investor allocations
+/api/risk/  Retrieve computed credit-risk results
+This modular REST structure enables integration with quantitative notebooks, external datasets, or portfolio simulators.</p>
+<h2 id="10-setup-execution">10. Setup &amp; Execution</h2>
+<p>Local Installation
+git clone <repo-url>
+cd bridgecapital-master
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements/base.txt
+export DATABASE_URL="postgres:///p2p_platform"
+python manage.py migrate
+python manage.py createsuperuser
+python manage.py runserver
+Access:
+Application → http://127.0.0.1:8000
+Admin Panel → http://127.0.0.1:8000/admin</p>
+<h2 id="11-research-applications">11. Research Applications</h2>
+<p>This project can be extended to:
+Empirical testing of credit-risk models on public datasets,
+Portfolio-level stress testing and scenario simulations,
+Analysis of KYC-policy effects on portfolio composition,
+Educational experiments in financial-system design.
+These directions align directly with the EPFL MFE focus on quantitative modelling, computational finance, and systemic risk.</p>
+<h2 id="12-example-academic-summary">12. Example Academic Summary</h2>
+<p>Project: P2P Credit-Risk &amp; Lending Simulation Platform
+Role: Developer / Researcher
+Stack: Python 3.13, Django 4.2, PostgreSQL, REST API, MkDocs
+Developed a modular prototype integrating credit-risk scoring, borrower KYC verification, and investor allocation logic. Demonstrated the application of probabilistic credit-risk models and compliance workflows in a unified fintech environment — bridging data analytics, software engineering, and financial regulation.</p>
+<h2 id="13-acknowledgements">13. Acknowledgements</h2>
+<p>The architectural concept was originally inspired by Bridge Capital, a private-markets intermediary platform.
+This academic adaptation was designed and implemented by Irina Cursunji in collaboration with Maxwell Koulen, repurposed for research and educational demonstration in quantitative risk management and fintech systems design.</p>
+<h2 id="14-references-further-reading">14. References &amp; Further Reading</h2>
+<p>Basel Committee on Banking Supervision.
+Sound Credit Risk Assessment and Valuation for Loans.
+Bank for International Settlements (BIS), June 2006.
+J. C. Hull.
+Risk Management and Financial Institutions.
+6th Edition, Wiley &amp; Sons, 2023.
+Django Documentation: https://docs.djangoproject.com
+End of Documentation – Prepared by Irina Cursunji (2025)</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = ".",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="js/base.js"></script>
+        <script src="search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>
+
+<!--
+MkDocs version : 1.6.1
+Build Date UTC : 2025-11-11 15:59:31.265970+00:00
+-->
